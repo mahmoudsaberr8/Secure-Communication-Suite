@@ -1,0 +1,37 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Security & Application Data (SENSITIVE)
+keys/                  # Contains private cryptographic keys
+users.json            # Contains user account information
+messages.json         # Contains application messaging data
+
+# Environment Variables
+.env
+.env.local
+
+# IDE & System Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# OS Files
+Thumbs.db
